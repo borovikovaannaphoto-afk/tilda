@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tilda": {
+      "type": "http",
+      "url": "https://tilda.cc/api/mcp/",
+      "headers": {
+        "Authorization": "Bearer mcp_tilda_6d735e4b85b15c0a270a34bfdec77c4357582ece0621eaff"
+      }
+    }
+  }
+}
